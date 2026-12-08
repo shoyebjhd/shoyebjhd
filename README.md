@@ -1,12 +1,12 @@
 # Abdullah Al Shoyeb — Principal WordPress & WooCommerce Architect
 
-**Founder & Lead Engineer at [EOSITE Digital Engineering Studio](https://eosite.com/)** · White-Label Agency Partner (`100+` Irish builds · `1,000+` Australian pre-launch QA audits) · Founder of [MistCulture.com](https://mistculture.com/) (`300+` scientific guides & `30+` calculators) · Upwork Top Rated (`100%` Job Success)
+**Founder & Lead Engineer at [EOSITE Digital Engineering Studio](https://eosite.com/)** · White-Label Agency Partner (`100+` Irish builds · `1,000+` Australian pre-launch QA audits) · Founder of [MistCulture.com](https://mistculture.com/) (`300+` scientific guides & `31+` tools) · Upwork Top Rated (`100%` Job Success)
 
 > Building zero-bloat WordPress & WooCommerce infrastructure, custom PHP 8.3 APIs, sub-1.2s Core Web Vitals themes, and standalone GPLv2 plugins without SaaS lock-in.
 
 [![EOSITE Studio](https://img.shields.io/badge/Studio-eosite.com-0ea5e9?style=flat-square)](https://eosite.com/)
 [![25 Free Tools](https://img.shields.io/badge/Free_Browser_Tools-25_Utilities-10b981?style=flat-square)](https://eosite.com/tools/)
-[![Open-Source Suite](https://img.shields.io/badge/WP_Plugins-13_Open--Source_Packages-6366f1?style=flat-square)](https://eosite.com/open-source/)
+[![Open-Source Suite](https://img.shields.io/badge/WP_Plugins-14_Open--Source_Packages-6366f1?style=flat-square)](https://eosite.com/open-source/)
 [![Services](https://img.shields.io/badge/Fixed--Scope_Sprints-Explore_Services-f59e0b?style=flat-square)](https://eosite.com/services/)
 
 ---
@@ -29,6 +29,8 @@ Every plugin below is standalone, GPLv2/MIT licensed, built for WordPress 6.6–
 | **EOSITE ShelfGrid** | Gutenberg affiliate product cards, comparison tables & `/go/` link cloaker | [Repo](https://github.com/shoyebjhd/shelfpulse-amazon-affiliate) · [Live Demo](https://playground.wordpress.net/?blueprint-url=https://raw.githubusercontent.com/shoyebjhd/shelfpulse-amazon-affiliate/main/.wordpress-org/blueprints/blueprint.json) | [Affiliate Schema Studio](https://eosite.com/tools/amazon-asin-affiliate-builder/) |
 | **EOSITE CareLedger** | White-label client PDF/email reports, 25-point Launch QA & `Cmd+K` Spotlight | [Repo](https://github.com/shoyebjhd/eosite-agency-command-reporter) · [Live Demo](https://playground.wordpress.net/?blueprint-url=https://raw.githubusercontent.com/shoyebjhd/eosite-agency-command-reporter/main/.wordpress-org/blueprints/blueprint.json) | [Pre-Launch QA Audit](https://eosite.com/pre-launch-wordpress-qa-audit/) |
 | **EOSITE Agent Discovery** | Read-only WordPress MCP (`JSON-RPC 2.0`) server, `/llms.txt` & Markdown | [Repo](https://github.com/shoyebjhd/eosite-mcp-llms-ai-bridge) | [Robots.txt AI Builder](https://eosite.com/tools/robots-ai-generator/) |
+| **EOSITE LaunchGate QA** | Standalone 12-check pre-launch QA, CWV, SEO & Elementor auditor (`WP-CLI`) | [Repo](https://github.com/shoyebjhd/eosite-prelaunch-qa-checklist) | [Pre-Launch QA Audit](https://eosite.com/pre-launch-wordpress-qa-audit/) |
+| **EOSITE IndexPilot** | Standalone IndexNow auto-submitter, HTTP `410 Gone` cleaner & sitemap auditor | [Repo](https://github.com/shoyebjhd/indexpilot-crawl-indexnow) | [IndexNow Sitemap Auditor](https://eosite.com/tools/indexnow-sitemap-auditor/) |
 | **Autoload & Hardening MU** | Single-file MIT `mu-plugins/` security headers + WP-CLI autoload commands | [Repo](https://github.com/shoyebjhd/eosite-wp-security-autoload-mu) | [WAF Rule Generator](https://eosite.com/tools/waf-rule-generator/) |
 
 Browse the full catalog with direct ZIP downloads at **[eosite.com/open-source/](https://eosite.com/open-source/)**.
